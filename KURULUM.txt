@@ -1,0 +1,2 @@
+V9.26 aday paket
+Dosyaları aynı HTTPS dizinine yükleyin (ör. GitHub Pages). index.html bağlantısını paylaşın. WhatsApp içinden açılmazsa Chrome/Safari ile açın. İlk çevrimiçi açılışta çevrimdışı paket hazır mesajını bekleyin. Android: tarayıcı menüsü > Ana ekrana ekle; iOS Safari: Paylaş > Ana Ekrana Ekle. Uçak modunda yeniden açarak test edin. Yerel HTML kayıtları yeni web adresine otomatik taşınmaz. Her yeni sürümde sw.js CACHE adını değiştirin. Eski sekmeleri kapatıp tekrar açın. Kamuya açık yayın öncesi kurum onayı ve hukuki kontrol gereklidir.
