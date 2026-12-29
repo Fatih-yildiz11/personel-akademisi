@@ -9,3 +9,24 @@ body main{padding:8px 12px 68px}body:not(.homeActive925) main>section:first-chil
 #content .reader9252,#content .index9252,#content .practice9253,#content .law9254{padding:12px;margin:6px 0}#content .reader9252 p,#content .reader9252 li{line-height:1.65}#content .readerTools9252{gap:5px;margin:0 0 8px}#content .read924{padding:10px;margin:8px 0}#content #groups914>details{padding:4px 8px;margin:5px 0}#content #groups914 button{margin:3px 0}#content .step91{gap:6px;margin:8px 0}#content .practice9253 label:has(input){padding:10px!important;margin:5px 0}#content .lawQuick9254{gap:4px;margin:6px 0}#content .law9254 input[type=search]{padding:9px}#content .lawFilters9254 label{margin:4px 0}
 #tools813{margin:3px 0;gap:4px}#tools813 button{min-height:44px}#v8menu{min-height:44px;margin:4px 0}footer{padding:6px;font-size:10px}
 }
+
+/* V9.27.3 mobile-first */
+@media(max-width:760px){
+body:not(.homeActive925) header{padding:7px 12px;display:flex;align-items:center;gap:8px;min-height:48px}
+body:not(.homeActive925) header>small,body:not(.homeActive925) header>p,body:not(.homeActive925) header>.qa9233{display:none}
+body:not(.homeActive925) header h1{font-size:17px;margin:0}
+body:not(.homeActive925) main{padding:4px 8px 65px}
+body:not(.homeActive925) #pwaStatus927.ready927{display:none}
+#content .reader9252,#content .index9252,#content .practice9253,#content .law9254{padding:8px;margin:3px 0;border:0;border-radius:6px;box-shadow:none}
+#content .reader9252 section,#content .reader9252 article{padding:8px;margin:5px 0;box-shadow:none}
+#content #groups914>details{padding:0 6px;margin:2px 0;border-radius:6px}
+#content #groups914>details>summary{font-size:14px;min-height:44px;padding:9px 3px}
+#content .readerTools9252{display:flex;gap:4px;margin:0 0 4px}
+#content .readerTools9252 button{flex:1}
+#content .reader9252 .step91{position:sticky;bottom:58px;z-index:5;background:var(--panel);padding:4px;box-shadow:0 -2px 8px #0001}
+#content .reader9252 .step91 button{flex:1}
+#content .practice9253 label:has(input){padding:8px!important;margin:4px 0}
+#tools813{padding:0;gap:3px}#tools813 button{font-size:11px;padding:4px 7px}
+#content .links925 button{margin:3px 0}
+body:not(.homeActive925) footer{font-size:10px;padding:4px}
+}
