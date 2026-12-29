@@ -30,3 +30,6 @@ body:not(.homeActive925) #pwaStatus927.ready927{display:none}
 #content .links925 button{margin:3px 0}
 body:not(.homeActive925) footer{font-size:10px;padding:4px}
 }
+
+/* V9.28.1 shared mobile shell */
+@media(max-width:760px){body.mobileShell928:not(.homeActive925) #nav,body.mobileShell928:not(.homeActive925) #v8menu,body.mobileShell928:not(.homeActive925) #tools813{display:none!important}body.mobileShell928:not(.homeActive925) header{display:none}#mobileBar928{display:flex;align-items:center;gap:8px;min-height:48px;padding:2px 8px;background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:19}#mobileBar928 button{min-width:44px;min-height:44px;padding:4px 8px}#mobileBar928 strong{flex:1;font-size:16px;overflow-wrap:anywhere}body.homeActive925 #mobileBar928{display:none}#content:focus:not(:focus-visible){outline:none}#content .mobileMenu928{display:grid;gap:6px}#content .mobileMenu928 button{text-align:left;min-height:48px;margin:0}}@media(min-width:761px){#mobileBar928{display:none}}
